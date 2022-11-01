@@ -7,3 +7,6 @@
 [Maven doc](https://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html)
 
 [Running tests](https://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html)
+
+# dotEnv
+[Repo](https://github.com/cdimascio/dotenv-java)
