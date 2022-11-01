@@ -6,3 +6,6 @@ JUnit permet une automatisation des tests, est facile à utilisé et a une doc a
 
 # [dotEnv](https://github.com/cdimascio/dotenv-java)
 Charge les variables d'un fichier env dans l'environnement, y facilitant l'accès.
+
+# [JDK 19](https://jdk.java.net/19/)
+Version la plus récente du JDK, assure que le programme reste non obsolète le plus longtemps possible.
