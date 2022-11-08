@@ -3,4 +3,4 @@ Ce wiki recense les choix technologiques, les diverses conventions ainsi que la 
 - [Conventions](Conventions)
 - [Technologies](Technologies)
 - [Gestion des branches](Gestion-des-branches)
-- [Bibliographie](Bibliographie.md)
+- [Bibliographie](Bibliographie)
