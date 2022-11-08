@@ -1,17 +1,29 @@
-# [Maven](https://maven.apache.org)
-Maven facilite grandement la gestion des dépendances, notamment l'installation qui se fait via une simple commande.
+# Choix technologiques
 
-# [JUnit](https://junit.org/junit5/)
-JUnit permet une automatisation des tests, est facile à utilisé et a une doc abondante.
+## [JDK 17](https://adoptium.net/)
 
-# [dotEnv](https://github.com/cdimascio/dotenv-java)
-Charge les variables d'un fichier env dans l'environnement, y facilitant l'accès.
+Pour pouvoir bénéficier des dernières fonctionnalités de Java ([record](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Record.html), [pattern matching](https://docs.oracle.com/en/java/javase/18/language/pattern-matching-switch-expressions-and-statements.html)), nous avons choisi de travailler avec la version 17 de Java. De plus, cette dernière est encore en LTS (Long Term Support).
 
-# [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
-Nous avons utilisé cette version étant donné qu'elle est en LTS (Long Term Support) et que nous n'avions pas besoin des features apportées par les versions plus récentes.
+## [Maven](https://maven.apache.org)
 
-# [SDK AWS](https://github.com/aws/aws-sdk-java-v2/#using-the-sdk)
-Permet de travailler facilement avec AWS. Seulement les modules nous intéressant sont importés.
+Nous l'avons choisi car il est largement utilisé par la communauté Java. Nous possédons également une certaine expérience avec ce gestionnaire de dépendances.
 
-# [Jackson](https://github.com/FasterXML/jackson)
-Facilite la lecture et l'écriture des fichiers JSON.
+## [JUnit](https://junit.org/junit5/)
+
+Etant une des librairies de test les plus utilisées et aynant une bonne documentation, nous l'avons choisie pour nos tests unitaires.
+
+## [dotenv-java](https://github.com/cdimascio/dotenv-java)
+
+Nous avons choisi cette librairie car elle ne nécessite aucunes dépendances supplémentaires et sa documentation est très claire.
+
+## [SDK AWS](https://github.com/aws/aws-sdk-java-v2/#using-the-sdk)
+
+Pour communiquer avec les services d'Amazon, nous avons décidé d'utiliser leur SDK pour éviter de devoir réinventer la roue.
+
+## [Jackson](https://github.com/FasterXML/jackson)
+
+Ayant déjà utilisé cette librairie pour le projet précédent, nous l'avons à nouveau choisie pour sa facilité d'utilisation.
+
+## [JCommander](https://jcommander.org/)
+
+La documentation fournie étant au top, nous sommes parti sur cette dernière pour réaliser un petit `CLI`.
