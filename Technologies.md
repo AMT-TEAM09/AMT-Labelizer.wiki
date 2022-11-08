@@ -7,7 +7,7 @@ JUnit permet une automatisation des tests, est facile à utilisé et a une doc a
 # [dotEnv](https://github.com/cdimascio/dotenv-java)
 Charge les variables d'un fichier env dans l'environnement, y facilitant l'accès.
 
-# [JDK 17](https://jdk.java.net/17/)
+# [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 Les records et le pattern pour le switch est nécessaire.
 
 # [SDK AWS](https://github.com/aws/aws-sdk-java-v2/#using-the-sdk)
