@@ -8,7 +8,7 @@ JUnit permet une automatisation des tests, est facile à utilisé et a une doc a
 Charge les variables d'un fichier env dans l'environnement, y facilitant l'accès.
 
 # [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
-Les records et le pattern pour le switch est nécessaire.
+Nous avons utilisé cette version étant donné qu'elle est en LTS (Long Term Support) et que nous n'avions pas besoin des features apportées par les versions plus récentes.
 
 # [SDK AWS](https://github.com/aws/aws-sdk-java-v2/#using-the-sdk)
 Permet de travailler facilement avec AWS. Seulement les modules nous intéressant sont importés.
