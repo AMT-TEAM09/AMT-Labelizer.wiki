@@ -3,9 +3,9 @@
 
 [Documentation du CLI](https://aws.amazon.com/fr/cli/)
 
-[Rekognition Java](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/java_rekognition_code_examples.html)
+[Rekognition](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/java_rekognition_code_examples.html)
 
-[S3 Java](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3-objects.html)
+[S3](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3-objects.html)
 
 # Maven
 [Maven doc](https://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html)
