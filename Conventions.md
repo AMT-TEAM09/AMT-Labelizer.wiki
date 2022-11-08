@@ -1,7 +1,6 @@
-Bucket : nous suivons la [convention aws](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
+# Code
+Nous utilisons les conventions de nommage oracle trouvable [ici](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html).
 
-Variables : [lowerCamelCase](https://fr.wiktionary.org/wiki/lowerCamelCase#:~:text=Nom%20commun&text=Informatique)
+# Commit
+Les noms des commits doivent être écrit en français et représenté clairement les modifications qu'il apporte.
 
-Classes : [UpperCamelCase](https://fr.wikipedia.org/wiki/Camel_case#:~:text=camel%20case%20link.-,Variations%20et%20synonymes,case%2C%20elle%20est%20en%20minuscule.)
-
-Nom des classes de test : [norme maven](https://maven.apache.org/surefire/maven-surefire-plugin/examples/inclusion-exclusion.html)
