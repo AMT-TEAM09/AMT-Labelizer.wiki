@@ -10,7 +10,7 @@ Nous l'avons choisi car il est largement utilisé par la communauté Java. Nous 
 
 ## [JUnit](https://junit.org/junit5/)
 
-Etant une des librairies de test les plus utilisées et aynant une bonne documentation, nous l'avons choisie pour nos tests unitaires.
+Étant une des librairies de test les plus utilisées et possédant une bonne documentation, JUnit est parfait pour notre situation.
 
 ## [dotenv-java](https://github.com/cdimascio/dotenv-java)
 
@@ -26,4 +26,4 @@ Ayant déjà utilisé cette librairie pour le projet précédent, nous l'avons �
 
 ## [JCommander](https://jcommander.org/)
 
-La documentation fournie étant au top, nous sommes parti sur cette dernière pour réaliser un petit `CLI`.
+La documentation fournie étant au top et la librairie très petite, nous sommes parti sur cette dernière pour réaliser un `CLI` simple.
