@@ -27,3 +27,6 @@ Ayant déjà utilisé cette librairie pour le projet précédent, nous l'avons �
 ## [JCommander](https://jcommander.org/)
 
 La documentation fournie étant au top et la librairie très petite, nous sommes parti sur cette dernière pour réaliser un `CLI` simple.
+
+## Gestion des données sensibles
+Nous avons choisi de transmettre les données sensibles (clé d'accès) à nos containers docker via un fichier .env, étant donné que l'alternative des docker secret est très compliquée à mettre en place et rapporte peu au niveau de la sécurité.
