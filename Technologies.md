@@ -20,6 +20,10 @@ Nous avons choisi cette librairie car elle ne nécessite aucunes dépendances su
 
 Pour communiquer avec les services d'Amazon, nous avons décidé d'utiliser leur SDK pour éviter de devoir réinventer la roue.
 
+## [Spring Boot](https://spring.io/projects/spring-boot)
+
+Etant une des librairies les plus utilisées pour développer des applications Java et possédant un écosystème très riche, nous avons décidé de l'utiliser pour réaliser notre `API`.
+
 ## [Jackson](https://github.com/FasterXML/jackson)
 
 Ayant déjà utilisé cette librairie pour le projet précédent, nous l'avons à nouveau choisie pour sa facilité d'utilisation.
@@ -28,5 +32,9 @@ Ayant déjà utilisé cette librairie pour le projet précédent, nous l'avons �
 
 La documentation fournie étant au top et la librairie très petite, nous sommes parti sur cette dernière pour réaliser un `CLI` simple.
 
+## [Methanol](https://mizosoft.github.io/methanol/)
+
+Pour pouvoir réaliser des requêtes HTTP gérant les fichiers, nous avons choisi cette librairie car elle est très légère et n'est qu'un wrapper autour du [HttpClient](https://docs.oracle.com/en/java/javase/17/docs/api/java.net.http/java/net/http/HttpClient.html) de Java.
+
 ## Gestion des données sensibles
-Nous avons choisi de transmettre les données sensibles (clé d'accès) à nos containers docker via un fichier .env, étant donné que l'alternative des docker secret est très compliquée à mettre en place et rapporte peu au niveau de la sécurité.
+Nous avons choisi de transmettre les données sensibles (clés d'accès) à nos containers docker via un fichier .env, étant donné que l'alternative des docker secrets nécessite d'utiliser [Docker Swarm](https://docs.docker.com/engine/swarm/).
